@@ -120,6 +120,25 @@ For each dataset the app tries this year first, then each earlier year, until it
 - U.S. Department of Education, National Center for Education Statistics (NCES): Common Core of Data (CCD) and the Integrated Postsecondary Education Data System (IPEDS)
 - Accessed through the [Urban Institute Education Data Portal](https://educationdata.urban.org/)
 
+## Deploy (free)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/safvanraj/StateSchoolsApp)
+
+The repo includes a `Dockerfile` and a `render.yaml`, so it runs on [Render](https://render.com)'s free plan:
+
+1. Sign in to Render with GitHub.
+2. Click **New → Blueprint** and pick this repo (or use the button above).
+3. Click **Deploy**. Every `git push` redeploys the app automatically.
+
+On the free plan the app sleeps after 15 minutes with no visitors, and the first visit after that takes about a minute to wake it.
+
+To run it with Docker anywhere else:
+
+```bash
+docker build -t stateschoolsapp .
+docker run -p 8080:8080 stateschoolsapp
+```
+
 ## Author
 
 **Mohmedsafvan Raj** · [@safvanraj](https://github.com/safvanraj)
